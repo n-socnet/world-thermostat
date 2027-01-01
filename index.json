@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "World Thermostat, 2026-12-31",
+    "temp": "hot",
+    "path": "posts/2026-12-31.md"
+  },
+  {
     "date": "2026-12-30",
     "title": "World Thermostat, 2026-12-30",
     "temp": "hot",
